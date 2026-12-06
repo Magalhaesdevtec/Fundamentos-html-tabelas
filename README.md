@@ -1,5 +1,5 @@
-# Tabela-html-1-2
-Desenvolvendo Habilidades em HTML
+# Fundamentos em HTML
+Sou um estudante entusiasmado por tecnologia e inovação. Estou cursando ANALISE E DESENVOLVIMENTO DE SISTEMAS, buscando melhorar meus conhecimentos e habilidades técnicas.
 # Estrutura Base
 !DOCTYPE HTML Define que o documento segue o padrão HTML5, garante que os browser renderizem os códigos por padrão.
 html lang="pt-Br" tag raiz do documento, configurado para idioma portugues Brasil.
