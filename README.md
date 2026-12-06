@@ -14,6 +14,6 @@ BODY Contém todo o conteúdo visual renderizado pelo navegador.
 TR 'Table Row' Cria uma linha Horizontal em cada tabela 'tr' agrupa um conjunto de tabela.
 TH 'Table Header' Define uma célula de cabeçalho.
 TD 'Table Data' Define uma célula comum dentro de uma linha.
-# Lógica de Mesclagem Vertical
+# Lógica de Mesclagem Vertical e Horizontal
 **Rowspan="2" Faz com que uma célula se estenda verticalmente por duas linhas consecutiva.
 **Consplan="2" Faz com que célula se estenda horizontalmente por duas colunas na mesma linha.
